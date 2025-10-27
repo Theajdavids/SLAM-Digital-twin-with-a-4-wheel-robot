@@ -1,0 +1,19 @@
+{
+    "ros.distro": "jazzy",
+    "python.autoComplete.extraPaths": [
+        "/home/ajdavids/ros2_ws/build/my_py_pkg",
+        "/home/ajdavids/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages",
+        "/home/ajdavids/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages",
+        "/home/ajdavids/Simulation_proj/install/python_pkgs/lib/python3.12/site-packages",
+        "/home/ajdavids/trials_/install/trials_py_pkg/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/ajdavids/ros2_ws/build/my_py_pkg",
+        "/home/ajdavids/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages",
+        "/home/ajdavids/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages",
+        "/home/ajdavids/Simulation_proj/install/python_pkgs/lib/python3.12/site-packages",
+        "/home/ajdavids/trials_/install/trials_py_pkg/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ]
+}
